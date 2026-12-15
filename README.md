@@ -43,6 +43,7 @@ Whether you're a student, coder, researcher, or budding tech enthusiast, these r
 33. [DevOps Roadmap](#DevOps-Roadmap)
 34. [Awesome System Design Sources](#Awesome-system-design-resources)
 35. [Design Patterns For Humans](#design-patterns-for-humans)
+36. [Grokking System Design](#grokking-system-design)
 
 
 ## Roadmap
@@ -596,6 +597,20 @@ This is an effortful approach to making design patterns easy for everyone to und
 The author systematically explains the Design Patterns breaks them into respective categories and explains each of them in easy terms along with the sample code added.
 
 Repo link : https://github.com/kamranahmedse/design-patterns-for-humans
+
+<div align="right">
+  <b><a href="#table-of-contents">↥ Back To Top</a></b>
+</div>
+
+## Grokking System Design
+
+This repository is the free, open companion to the Grokking the System Design Interview course by DesignGurus.io.
+
+It teaches a small set of building blocks, such as caching, sharding, replication, and consistency, through 30 pattern pages, and then applies them in walkthroughs for 59 interview questions, such as TinyURL, WhatsApp, Uber, and a rate limiter.
+
+It also includes 35 cheat sheets, 19 deep dives on real systems such as Kafka, Dynamo, and Spanner, guides for 122 companies, and study plans that run from one day to three months.
+
+Repo link: https://github.com/design-gurus/grokking-system-design
 
 <div align="right">
   <b><a href="#table-of-contents">↥ Back To Top</a></b>
